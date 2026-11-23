@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/MB85RC256V-DS11v1-E.pdf" />
+    <File Path="docs/MB85RC256V-DS11v1-E.txt" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="App/ImplicateX.TinyCLR.Drivers.Memory.Mb85Rc256v.App.csproj" DisplayName="ImplicateX.TinyCLR.Drivers.Memory.Mb85Rc256v.App" Id="d65ce240-c284-4d34-b83a-b1ca2bedf2b0">
+    <Deploy />
+  </Project>
+  <Project Path="ImplicateX.TinyCLR.Drivers.Memory.Mb85Rc256v.csproj" DisplayName="ImplicateX.TinyCLR.Drivers.Memory.Mb85Rc256v" Id="6861ae81-0d37-bbda-7a2a-3706fa48469e" />
+</Solution>
