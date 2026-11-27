@@ -11,8 +11,8 @@
     <ProjectGuid>{6861AE81-0D37-BBDA-7A2A-3706FA48469E}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>ImplicateX.TinyCLR.Drivers.Display</RootNamespace>
-    <AssemblyName>ImplicateX.TinyCLR.Drivers.Display.Generic16x2VFD</AssemblyName>
+    <RootNamespace>ImplicateX.TinyCLR.Drivers.Memory</RootNamespace>
+    <AssemblyName>ImplicateX.TinyCLR.Drivers.Memory.Mb85Rc256v</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <NoStdLib>true</NoStdLib>
